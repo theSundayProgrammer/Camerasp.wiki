@@ -1,0 +1,1 @@
+Camerasp is a 'security' camera based on Raspberry Pi, except it has no security. It has a camera with a web interface that can be used to capture images that can be displayed on any device with a browser. It has an open software architecture that can be extended and modified to suit individual needs. 
